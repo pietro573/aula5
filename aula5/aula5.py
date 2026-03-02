@@ -1,10 +1,9 @@
 # importação da bliblioteca
 import random
 #sorteio do número aleátorio
-numero = random.randint(0,10)
-
-#teste
-#print(numero)
+numero = random.randint(0,)
+errou = True
+tentativas_max = 3
 
 tentativas = 1
 while(tentativas <=3):
@@ -14,6 +13,9 @@ while(tentativas <=3):
         print('parabens, você é o bonzão mesmo')
         break
     else:
-            print('errou :(')
-            tentativas = tentativas + 1 
+        print("você errou")
+        tentativas = tentativas + 1 
+
+    if errou == True:
+            print( 'o numero sorteado era:', numero) # mostra pra quem errou
 print('### fim de jogo ###')
